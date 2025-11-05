@@ -59,3 +59,4 @@ bot.on("callback_query", async (query) => {
 });
 
 console.log("🚀 البوت يعمل الآن...");
+
