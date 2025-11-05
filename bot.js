@@ -15,7 +15,7 @@ bot.onText(/\/start/, (msg) => {
 
 async function getWallpaper(query) {
   try {
-    const url = `https://api.unsplash.com/search/photos?query=${encodeURIComponent(query)}&orientation=landscape&content_filter=high&per_page=30&client_id=${UNSPLASH_ACCESS_KEY}`;
+    const url = `https://api.unsplash.com/search/photos?query=${encodeURIComponent(query)}`;
     const res = await axios.get(url);
     const results = res.data.results;
     if (results.length === 0) return null;
@@ -59,4 +59,5 @@ bot.on("callback_query", async (query) => {
 });
 
 console.log("🚀 البوت يعمل الآن...");
+
 
